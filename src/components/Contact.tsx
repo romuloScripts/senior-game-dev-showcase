@@ -2,7 +2,7 @@ import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { Mail, Linkedin, Github, MapPin, Phone, Send } from 'lucide-react';
+import { Mail, Linkedin, Github, MapPin, Send } from 'lucide-react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -86,16 +86,6 @@ const EMAILJS_PUBLIC_KEY = 'aFAYt1B__1bhAzCFC';
                   <div>
                     <h4 className="text-gaming-text font-semibold">Email</h4>
                     <p className="text-gaming-text-muted">romulossan@gmail.com</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 bg-gaming-bg-tertiary rounded-lg flex items-center justify-center">
-                    <Phone className="h-5 w-5 text-gaming-primary" />
-                  </div>
-                  <div>
-                    <h4 className="text-gaming-text font-semibold">Phone</h4>
-                    <p className="text-gaming-text-muted">+55 (31) 9 9116-7675</p>
                   </div>
                 </div>
 
