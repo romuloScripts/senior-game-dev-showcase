@@ -14,28 +14,36 @@ import wellsImage from '@/assets/wells.jpg';
 import jequiImage from '@/assets/jequi.jpg';
 import oleImage from '@/assets/ole.jpg';
 
+type Game = {
+  title: string;
+  status?: string;
+  role: string;
+  year: string;
+  description: string;
+  contribution?: string;
+  technologies: string[];
+  stats: { company: string; platform: string };
+  image: string;
+  links?: { label: string; url: string }[];
+  featured?: boolean;
+};
+
 const Games = () => {
-  const games = [
-    {
-      title: "Clawball",
-      role: "Associate Principal Gameplay Programmer",
-      year: "2023-2025",
-      description: "Clawball is a multiplayer Cat vs. Cat VR Soccer Game featuring fast-paced action, physics-based gameplay, and a vibrant art style.",
-      technologies: ["Unreal", "C++", "Networking", "Physics", "Blueprint", "UI" , "VR"],
-      stats: { company: "ARVORE Immersive", platform: "Meta Quest" },
-      image: clawballImage,
-      playLink: "https://clawball.com/",
-      featured: true
-    },
+  const games: Game[] = [
     {
       title: "Pixel Ripped 1978",
       role: "Lead Gameplay Programmer",
       year: "2021-2023",
       description: "Pixel Ripped 1978 is a VR game where you play as a programmer at Atari in 1978, blending 2D retro gameplay with a 3D VR world.",
+      contribution: "Technical lead on a team that grew from a few developers to around 30 people. Contributed to direction, scope and prioritization, and to developing and coordinating tools used across projects (testing tools, level editors, dialogue systems). Introduced code review, feature freeze, Git Flow and technical documentation.",
       technologies: ["Unity", "C#", "Custom Tools", "Analytics", "HLSL", "VR", "AI"],
       stats: { company: "ARVORE Immersive", platform: "PC, PS5, Meta Quest" },
       image: pixel78Image,
-      playLink: "https://atari.com/products/pixel-ripped-1978?srsltid=AfmBOor0ciKK9Wr7FNesLyRSHNW1WehfJQKXLd_IgSecgegn810y541F",
+      links: [
+        { label: "Steam", url: "https://store.steampowered.com/app/2360690/" },
+        { label: "Atari store", url: "https://atari.com/products/pixel-ripped-1978" },
+        { label: "ARVORE page", url: "https://arvore.io/games/pixel-ripped-1978" }
+      ],
       featured: true
     },
     {
@@ -43,10 +51,14 @@ const Games = () => {
       role: "Lead Gameplay Programmer",
       year: "2020-2021",
       description: "Yuki is a VR Bullet Hell Roguelike mashup where you embody a space ranger and venture through a fantastic cosmos, dodging obstacles and bullets and fighting hordes of space monsters.",
+      contribution: "Implemented the entire bullet system with Unity's Job System and rendered all bullets with indirect rendering (Unity DrawInstanced commands), enabling thousands of bullets on Meta Quest.",
       technologies: ["Unity", "C#", "Optimization", "Graphics", "VR","Procedural Generation"],
       stats: { company: "ARVORE Immersive", platform: "PC, PS4, Meta Quest" },
       image: yukiImage,
-      playLink: "https://arvore.io/games/yuki-space-ranger",
+      links: [
+        { label: "Steam", url: "https://store.steampowered.com/app/1184500/" },
+        { label: "ARVORE page", url: "https://arvore.io/games/yuki-space-ranger" }
+      ],
       featured: true
     },
     {
@@ -57,7 +69,24 @@ const Games = () => {
       technologies: ["Unity", "C#", "VR"],
       stats: { company: "ARVORE Immersive", platform: "PC, Meta Quest" },
       image: thelineImage,
-      playLink: "https://arvore.io/games/the-line",
+      links: [
+        { label: "ARVORE page", url: "https://arvore.io/games/the-line" }
+      ],
+      featured: true
+    },
+    {
+      title: "Clawball",
+      role: "Associate Principal Gameplay Programmer",
+      year: "2023-2025",
+      description: "Clawball is a multiplayer Cat vs. Cat VR Soccer Game featuring fast-paced action, physics-based gameplay, and a vibrant art style.",
+      contribution: "Worked on multiplayer in Unreal (dedicated server, matchmaking and voice chat) and on gameplay features, and left tools and structures that kept helping the team after I left the project.",
+      technologies: ["Unreal", "C++", "Networking", "Physics", "Blueprint", "UI" , "VR"],
+      stats: { company: "ARVORE Immersive", platform: "Meta Quest" },
+      image: clawballImage,
+      links: [
+        { label: "ARVORE page", url: "https://arvore.io/games/clawball" },
+        { label: "Meta Quest Store", url: "https://www.meta.com/experiences/clawball/7890078401040025/" }
+      ],
       featured: true
     },
     {
@@ -77,37 +106,47 @@ const Games = () => {
       technologies: ["Unreal", "C++", "Gameplay", "Animation", "AI"],
       stats: { company: "Iron Studios", platform: "PC" },
       image: residiuumImage,
-      playLink: "https://www.youtube.com/watch?v=ELy1kiE4PqY"
+      links: [
+        { label: "Trailer", url: "https://www.youtube.com/watch?v=ELy1kiE4PqY" }
+      ]
     },
     {
       title: "Sansar",
       role: "Gameplay Programmer",
       year: "2018",
       description: "Sansar is the ultimate playground for creative mind and virtual explorers. Create your avatar, design worlds and join events organized by the community.",
+      contribution: "Maintenance and bug fixing on Sansar's in-house engine.",
       technologies: ["Custom Engine", "C++", "Networking", "UI", "Noesis"],
       stats: { company: "Sansar", platform: "PC" },
       image: sansarImage,
-      playLink: "https://www.sansar.com/"
+      links: [
+        { label: "Sansar", url: "https://www.sansar.com/" }
+      ]
     },
     {
       title: "Olé - Card Game",
+      status: "In development",
       role: "Senior Gameplay Programmer",
       year: "2020-2024",
       description: "Olé is a soccer card game with multiplayer features, where players can collect cards and build their own teams to compete against others.",
       technologies: ["Unreal", "C++", "Optimization", "Gameplay", "UI", "Multiplayer"],
       stats: { company: "Magitech Games", platform: "PC" },
       image: oleImage,
-      playLink: "https://store.steampowered.com/app/1329210/Ole__Card_Game/"
+      links: [
+        { label: "Steam page", url: "https://store.steampowered.com/app/1329210/Ole_Card_Game/" }
+      ]
     },
     {
-      title: "Lone Land ",
+      title: "Lone Land",
       role: "Gameplay Programmer",
       year: "2018-2019",
       description: "Lone Land is a contemplative platformer where you play as an unknown protagonist exploring a mysterious world revealed through environmental storytelling.",
       technologies: ["Unreal", "C++", "Optimization", "Gameplay", "UI"],
       stats: { company: "Magitech Games", platform: "PC" },
       image: lonelandImage,
-      playLink: "https://store.steampowered.com/app/771680/Shield_Impact/"
+      links: [
+        { label: "Steam", url: "https://store.steampowered.com/app/1216590/Lone_Land/" }
+      ]
     },
     {
       title: "Shield Impact",
@@ -117,7 +156,9 @@ const Games = () => {
       technologies: ["Unity", "C#", "Gameplay", "UI", "Custom Tools"],
       stats: { company: "Magitech Games", platform: "PC" },
       image: shieldimpactImage,
-      playLink: "https://www.sansar.com/"
+      links: [
+        { label: "Steam", url: "https://store.steampowered.com/app/771680/Shield_Impact/" }
+      ]
     },
     {
       title: "Wells",
@@ -127,7 +168,10 @@ const Games = () => {
       technologies: ["Unity", "C#", "Gameplay", "UI", "Custom Tools", "AI", "HLSL"],
       stats: { company: "Magitech Games", platform: "Xbox, PC, MAC, Linux" },
       image: wellsImage,
-      playLink: "https://towerupstudios.com/wells/"
+      links: [
+        { label: "Steam", url: "https://store.steampowered.com/app/528430/" },
+        { label: "Tower Up Studios", url: "https://towerupstudios.com/wells/" }
+      ]
     },
     {
       title: "Jequi`s Dream",
@@ -137,7 +181,9 @@ const Games = () => {
       technologies: ["Unity", "C#", "Gameplay", "UI"],
       stats: { company: "Magitech Games", platform: "Android, iOS" },
       image: jequiImage,
-      playLink: "https://towerupstudios.com/jequi/en/"
+      links: [
+        { label: "Tower Up Studios", url: "https://towerupstudios.com/jequi/en/" }
+      ]
     }
   ];
 
@@ -151,7 +197,7 @@ const Games = () => {
               Featured <span className="text-gaming-primary">Games</span>
             </h2>
             <p className="text-xl text-gaming-text-muted max-w-3xl mx-auto">
-              A showcase of the games I've worked on, 
+              A showcase of the games I've worked on,
               demonstrating my expertise across different genres and platforms.
             </p>
           </div>
@@ -159,8 +205,8 @@ const Games = () => {
           {/* Games Grid */}
           <div className="space-y-8">
             {games.map((game, index) => (
-              <Card 
-                key={index} 
+              <Card
+                key={index}
                 className={`overflow-hidden bg-gradient-card border-gaming-bg-tertiary hover:shadow-gaming transition-all duration-300 ${
                   game.featured ? 'ring-2 ring-gaming-primary/50' : ''
                 }`}
@@ -168,8 +214,8 @@ const Games = () => {
                 <div className="grid lg:grid-cols-2 gap-0">
                   {/* Game Image */}
                   <div className="relative overflow-hidden">
-                    <img 
-                      src={game.image} 
+                    <img
+                      src={game.image}
                       alt={game.title}
                       className="w-full h-64 lg:h-full object-cover hover:scale-105 transition-transform duration-300"
                     />
@@ -182,33 +228,41 @@ const Games = () => {
 
                   {/* Game Info */}
                   <div className="p-8">
-                    <div className="flex items-start justify-between mb-4">
-                      <div>
-                        <h3 className="text-2xl font-bold text-gaming-text mb-2">
+                    <div className="mb-4">
+                      <div className="flex flex-wrap items-center gap-3 mb-2">
+                        <h3 className="text-2xl font-bold text-gaming-text">
                           {game.title}
                         </h3>
-                        <p className="text-gaming-primary font-semibold">
-                          {game.role} • {game.year}
-                        </p>
+                        {game.status && (
+                          <span className="border border-gaming-secondary text-gaming-secondary px-3 py-1 rounded-full text-sm font-semibold">
+                            {game.status}
+                          </span>
+                        )}
                       </div>
-                      {game.playLink && game.playLink !== "#" && (
-                        <ExternalLink 
-                          className="h-5 w-5 text-gaming-text-muted hover:text-gaming-primary cursor-pointer transition-colors" 
-                          onClick={() => window.open(game.playLink, '_blank', 'noopener,noreferrer')}
-                        />
-                      )}
+                      <p className="text-gaming-primary font-semibold">
+                        {game.role} • {game.year}
+                      </p>
                     </div>
 
                     <p className="text-gaming-text-muted mb-6">
                       {game.description}
                     </p>
 
+                    {game.contribution && (
+                      <div className="mb-6">
+                        <h4 className="text-sm font-semibold text-gaming-text mb-2">My contribution</h4>
+                        <p className="text-gaming-text-muted text-sm">
+                          {game.contribution}
+                        </p>
+                      </div>
+                    )}
+
                     {/* Technologies */}
                     <div className="mb-6">
                       <h4 className="text-sm font-semibold text-gaming-text mb-2">Technologies Used:</h4>
                       <div className="flex flex-wrap gap-2">
                         {game.technologies.map((tech, techIndex) => (
-                          <span 
+                          <span
                             key={techIndex}
                             className="px-3 py-1 bg-gaming-bg-tertiary text-gaming-text-muted text-sm rounded-full"
                           >
@@ -229,6 +283,20 @@ const Games = () => {
                         <p className="text-gaming-text-muted text-sm">Platform</p>
                       </div>
                     </div>
+
+                    {/* Links */}
+                    {game.links && (
+                      <div className="flex flex-wrap gap-3 mt-6">
+                        {game.links.map((link) => (
+                          <Button key={link.url} variant="gaming-outline" size="sm" asChild>
+                            <a href={link.url} target="_blank" rel="noopener noreferrer">
+                              {link.label}
+                              <ExternalLink className="h-4 w-4 ml-2" />
+                            </a>
+                          </Button>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </div>
               </Card>

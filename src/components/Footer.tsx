@@ -86,7 +86,6 @@ const Footer = () => {
               <div className="space-y-2 text-gaming-text-muted">
                 <p>Curitiba, Brasil</p>
                 <p>romulossan@gmail.com</p>
-                <p>+55 (31) 9 9116-7675</p>
               </div>
             </div>
           </div>

@@ -35,7 +35,7 @@ const About = () => {
               About <span className="text-gaming-primary">Rômulo</span>
             </h2>
             <p className="text-xl text-gaming-text-muted max-w-3xl mx-auto">
-              With over 13 years of experience in game development, I've worked on everything from 
+              With over 14 years of experience in game development, I've worked on everything from 
               mobile games to PC, console, and virtual reality titles. My passion lies in creating engaging 
               gameplay experiences and pushing the boundaries of what's possible in interactive entertainment.
             </p>
@@ -65,7 +65,7 @@ const About = () => {
                 <div className="space-y-4">
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-gaming-primary rounded-full"></div>
-                    <span className="text-gaming-text-muted">13+ Years Experience</span>
+                    <span className="text-gaming-text-muted">14+ Years Experience</span>
                   </div>
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-gaming-primary rounded-full"></div>

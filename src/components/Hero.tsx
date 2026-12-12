@@ -30,7 +30,7 @@ const Hero = () => {
           
           {/* Main heading with gradient text */}
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
-            <span className="text-gaming-text">Senior </span>
+            <span className="text-gaming-text">Principal </span>
             <span className="bg-gradient-primary bg-clip-text text-transparent">
               Game Developer
             </span>
