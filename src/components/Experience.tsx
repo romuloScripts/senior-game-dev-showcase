@@ -10,6 +10,10 @@ const Experience = () => {
       period: "2022 - Present",
       description: "Leading VR development teams and defining project direction while delivering immersive experiences across multiple VR platforms.",
       achievements: [
+        "Defining technical standards, architecture and trade-offs across projects, preventing technical debt",
+        "Running fortnightly technical 1:1s, pair programming with other teams and Unreal workshops; maintaining onboarding and design document templates",
+        "Interviewing and selecting candidates, including for other disciplines",
+        "Spoke about developer careers at Gamescom Latam, representing ARVORE",
         "Delivered 3 VR projects for Rift, Quest, Vive, and PSVR platforms",
         "Designed clean architecture and documentation, improving onboarding and maintainability",
         "Applied performance optimization techniques in 2 products to ensure fluid gameplay",
