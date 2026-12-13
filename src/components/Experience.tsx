@@ -5,7 +5,7 @@ const Experience = () => {
   const experiences = [
     {
       company: "ARVORE Immersive Experiences",
-      position: "Associate Principal Gameplay Developer",
+      position: "Senior Specialist",
       location: "São Paulo, Brazil",
       period: "2022 - Present",
       description: "Leading VR development teams and defining project direction while delivering immersive experiences across multiple VR platforms.",
@@ -14,7 +14,6 @@ const Experience = () => {
         "Designed clean architecture and documentation, improving onboarding and maintainability",
         "Applied performance optimization techniques in 2 products to ensure fluid gameplay",
         "Led and mentored developer teams on 2 projects, fostering the growth of 5 developers",
-        "Reduced overtime by 100% through strategic planning and fostering personal accountability",
         "Boosted team productivity by implementing Git version control, Git Flow, and code reviews"
       ],
       technologies: ["Unreal", "C++", "Unity", "VR SDKs", "C#", "Git Flow", "Optimization", "Team Leadership"]

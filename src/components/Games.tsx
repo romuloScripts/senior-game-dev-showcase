@@ -70,13 +70,14 @@ const Games = () => {
       stats: { company: "ARVORE Immersive", platform: "PC, Meta Quest" },
       image: thelineImage,
       links: [
+        { label: "Steam", url: "https://store.steampowered.com/app/1214980/" },
         { label: "ARVORE page", url: "https://arvore.io/games/the-line" }
       ],
       featured: true
     },
     {
       title: "Clawball",
-      role: "Associate Principal Gameplay Programmer",
+      role: "Senior Specialist",
       year: "2023-2025",
       description: "Clawball is a multiplayer Cat vs. Cat VR Soccer Game featuring fast-paced action, physics-based gameplay, and a vibrant art style.",
       contribution: "Worked on multiplayer in Unreal (dedicated server, matchmaking and voice chat) and on gameplay features, and left tools and structures that kept helping the team after I left the project.",
@@ -120,6 +121,7 @@ const Games = () => {
       stats: { company: "Sansar", platform: "PC" },
       image: sansarImage,
       links: [
+        { label: "Steam", url: "https://store.steampowered.com/app/586110/" },
         { label: "Sansar", url: "https://www.sansar.com/" }
       ]
     },
@@ -165,8 +167,9 @@ const Games = () => {
       role: "Gameplay Programmer",
       year: "2014-2017",
       description: "Wells is an action side-scrolling game into a steampunk universe with a lot of enemies, explosions and gigantic bosses.",
+      contribution: "Gameplay programmer; helped with the Xbox port.",
       technologies: ["Unity", "C#", "Gameplay", "UI", "Custom Tools", "AI", "HLSL"],
-      stats: { company: "Magitech Games", platform: "Xbox, PC, MAC, Linux" },
+      stats: { company: "Tower Up Studios", platform: "Xbox, PC, MAC, Linux" },
       image: wellsImage,
       links: [
         { label: "Steam", url: "https://store.steampowered.com/app/528430/" },
@@ -174,12 +177,12 @@ const Games = () => {
       ]
     },
     {
-      title: "Jequi`s Dream",
+      title: "Jequi's Dream",
       role: "Junior Gameplay Programmer",
       year: "2015-2016",
       description: "Jequi's Dream is a dual-character endless runner where collecting water restores life and helps a new valley come to bloom.",
       technologies: ["Unity", "C#", "Gameplay", "UI"],
-      stats: { company: "Magitech Games", platform: "Android, iOS" },
+      stats: { company: "Tower Up Studios", platform: "Android, iOS" },
       image: jequiImage,
       links: [
         { label: "Tower Up Studios", url: "https://towerupstudios.com/jequi/en/" }

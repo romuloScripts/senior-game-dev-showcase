@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Heart } from 'lucide-react';
+import { Github, Linkedin, Heart } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -31,12 +31,6 @@ const Footer = () => {
                   className="text-gaming-text-muted hover:text-gaming-primary transition-colors"
                 >
                   <Linkedin className="h-5 w-5" />
-                </a>
-                <a 
-                  href="mailto:romulossan@gmail.com"
-                  className="text-gaming-text-muted hover:text-gaming-primary transition-colors"
-                >
-                  <Mail className="h-5 w-5" />
                 </a>
               </div>
             </div>
@@ -85,7 +79,6 @@ const Footer = () => {
               <h4 className="text-lg font-semibold text-gaming-text mb-4">Contact</h4>
               <div className="space-y-2 text-gaming-text-muted">
                 <p>Curitiba, Brasil</p>
-                <p>romulossan@gmail.com</p>
               </div>
             </div>
           </div>
@@ -94,7 +87,7 @@ const Footer = () => {
           <div className="border-t border-gaming-bg-secondary pt-8">
             <div className="flex flex-col md:flex-row items-center justify-between">
               <p className="text-gaming-text-muted text-sm mb-4 md:mb-0">
-                © {currentYear} Romulo Senior Game Developer Portfolio. All rights reserved.
+                © {currentYear} Romulo Principal Game Developer Portfolio. All rights reserved.
               </p>
             </div>
           </div>
