@@ -2,7 +2,7 @@ import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { Mail, Linkedin, Github, MapPin, Send } from 'lucide-react';
+import { Linkedin, Github, MapPin, Send } from 'lucide-react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -81,16 +81,6 @@ const EMAILJS_PUBLIC_KEY = 'aFAYt1B__1bhAzCFC';
               <div className="space-y-6 mb-8">
                 <div className="flex items-center space-x-4">
                   <div className="w-12 h-12 bg-gaming-bg-tertiary rounded-lg flex items-center justify-center">
-                    <Mail className="h-5 w-5 text-gaming-primary" />
-                  </div>
-                  <div>
-                    <h4 className="text-gaming-text font-semibold">Email</h4>
-                    <p className="text-gaming-text-muted">romulossan@gmail.com</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 bg-gaming-bg-tertiary rounded-lg flex items-center justify-center">
                     <MapPin className="h-5 w-5 text-gaming-primary" />
                   </div>
                   <div>
@@ -109,9 +99,6 @@ const EMAILJS_PUBLIC_KEY = 'aFAYt1B__1bhAzCFC';
                   </a>
                   <a href="https://github.com/romuloScripts" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-gaming-bg-tertiary rounded-lg flex items-center justify-center hover:bg-gaming-primary hover:text-gaming-bg-primary transition-colors">
                     <Github className="h-5 w-5" />
-                  </a>
-                  <a href="mailto:romulossan@gmail.com" className="w-12 h-12 bg-gaming-bg-tertiary rounded-lg flex items-center justify-center hover:bg-gaming-primary hover:text-gaming-bg-primary transition-colors">
-                    <Mail className="h-5 w-5" />
                   </a>
                 </div>
               </div>

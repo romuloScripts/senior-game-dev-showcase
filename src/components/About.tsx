@@ -53,7 +53,7 @@ const About = () => {
                     through code.
                   </p>
                   <p className="text-gaming-text-muted mb-4">
-                    Over the years, I've evolved into a senior developer, leading teams and architecting 
+                    Over the years, I've evolved into a principal developer, leading teams and architecting 
                     game systems that power millions of players' experiences. I specialize in gameplay
                     programming, multiplayer systems, graphics programming, and creating scalable game architectures.
                   </p>
