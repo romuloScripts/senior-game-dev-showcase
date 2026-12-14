@@ -21,7 +21,7 @@ const About = () => {
     {
       icon: <Award className="h-8 w-8" />,
       title: "Additional Skills",
-      items: ["Team Leadership", "Agile/Scrum", "Version Control", "CI/CD"]
+      items: ["Team Leadership", "Agile/Scrum", "Version Control", "CI/CD", "Photon"]
     }
   ];
 
