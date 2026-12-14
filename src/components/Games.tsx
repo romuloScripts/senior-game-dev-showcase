@@ -77,7 +77,7 @@ const Games = () => {
     },
     {
       title: "Clawball",
-      role: "Senior Specialist",
+      role: "Senior Specialist Gameplay Developer",
       year: "2023-2025",
       description: "Clawball is a multiplayer Cat vs. Cat VR Soccer Game featuring fast-paced action, physics-based gameplay, and a vibrant art style.",
       contribution: "Worked on multiplayer in Unreal (dedicated server, matchmaking and voice chat) and on gameplay features, and left tools and structures that kept helping the team after I left the project.",

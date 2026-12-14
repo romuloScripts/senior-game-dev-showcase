@@ -79,6 +79,10 @@ const About = () => {
                     <div className="w-2 h-2 bg-gaming-primary rounded-full"></div>
                     <span className="text-gaming-text-muted">Virtual Reality Expert</span>
                   </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-2 h-2 bg-gaming-primary rounded-full"></div>
+                    <span className="text-gaming-text-muted">English: Full Professional</span>
+                  </div>
                 </div>
               </div>
             </Card>
